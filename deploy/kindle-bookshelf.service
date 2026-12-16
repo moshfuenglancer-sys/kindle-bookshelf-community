@@ -1,0 +1,22 @@
+[Unit]
+Description=Kindle Bookshelf
+After=network.target
+
+[Service]
+DynamicUser=yes
+WorkingDirectory=/opt/kindle-bookshelf
+EnvironmentFile=/etc/kindle-bookshelf.env
+ExecStart=/usr/bin/python3 -B /opt/kindle-bookshelf/app.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+MemorySwapMax=0
+LimitCORE=0
+ProtectSystem=strict
+ProtectHome=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
