@@ -4,6 +4,21 @@
 
 A personal bookshelf for desktop and mobile browsers. Browse Douban charts, search Z-Library by title, author or ISBN, and send an EPUB or PDF to your Kindle. If you already have a book, you can upload it without signing in to a book source.
 
+## Screenshots
+
+**Desktop · Find a book** — Browse Douban charts by category or search by title, author or ISBN. Select EPUB or PDF to narrow your results.
+
+![Desktop bookshelf with search, format filters and ranked books](docs/screenshots/en-desktop.jpg)
+
+**Mobile · Preview and share** — Read a synopsis and reader reviews, then tap the heart to save a book. Friends can scan your list in **My list** to import titles and authors.
+
+<p align="center">
+  <img src="docs/screenshots/en-details.jpg" width="42%" alt="Mobile book details with synopsis, rating and reviews">
+  <img src="docs/screenshots/en-share.jpg" width="42%" alt="Mobile QR card for sharing three favorite books">
+</p>
+
+*The charts, ratings and reviews shown here are sample data.*
+
 **Send history** keeps the latest 200 send attempts in this browser for this site only. It is excluded from settings exports. Submitted means the outgoing mail server accepted the email. Check your Kindle for delivery. Clear history separately on shared devices.
 
 ## Favorites and batch transfers
