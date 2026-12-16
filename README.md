@@ -4,16 +4,6 @@
 
 A personal bookshelf for desktop and mobile browsers. Browse Douban charts, search Z-Library by title, author or ISBN, and send an EPUB or PDF to your Kindle. If you already have a book, you can upload it without signing in to a book source.
 
-## License and disclaimer
-
-The original code is available under the [MIT License](LICENSE), including for commercial use. Keep the copyright and permission notices in copies or substantial portions. Bundled libraries retain their own licenses listed below. This notice adds no conditions to MIT.
-
-**Content and services.** This independent project has no affiliation with or endorsement from Amazon, Kindle, Douban or Z-Library. No ebooks or accounts are supplied. Search results do not grant rights to books, covers, reviews or other third-party material. Check permissions, applicable laws and service terms before accessing, copying, sending or sharing content. Operators should review copyright, privacy and platform requirements before offering a public service.
-
-**Privacy and reliability.** Credentials can be stored in plain text in your browser. The server processes credentials and book data for the requested operations. Use a trusted server, HTTPS and access controls. Keep exported settings and migration QR codes private. SMTP acceptance does not confirm Kindle delivery. Third-party services may change or stop working. The software is provided as is, subject to the warranty and liability provisions in LICENSE to the extent permitted by law.
-
-For copyright concerns, open an issue identifying the repository file and the affected work. Omit credentials, private documents and personal information.
-
 **Send history** keeps the latest 200 send attempts in this browser for this site only. It is excluded from settings exports. Submitted means the outgoing mail server accepted the email. Check your Kindle for delivery. Clear history separately on shared devices.
 
 ## Favorites and batch transfers
@@ -170,3 +160,13 @@ node tests/collection.cjs
 ```
 
 The project includes jsQR 1.4.0 and qrcode-generator 1.4.4. See the [jsQR license](./web/jsQR-LICENSE.txt) and [qrcode-generator license](./web/qrcode-LICENSE.txt).
+
+## License and disclaimer
+
+The original code is available under the [MIT License](LICENSE), including for commercial use. Keep the copyright and permission notices in copies or substantial portions. Bundled libraries retain their own licenses listed below. This notice adds no conditions to MIT.
+
+**Content and services.** This independent project has no affiliation with or endorsement from Amazon, Kindle, Douban or Z-Library. No ebooks or accounts are supplied. Search results do not grant rights to books, covers, reviews or other third-party material. Check permissions, applicable laws and service terms before accessing, copying, sending or sharing content. Operators should review copyright, privacy and platform requirements before offering a public service.
+
+**Privacy and reliability.** Credentials can be stored in plain text in your browser. The server processes credentials and book data for the requested operations. Use a trusted server, HTTPS and access controls. Keep exported settings and migration QR codes private. SMTP acceptance does not confirm Kindle delivery. Third-party services may change or stop working. The software is provided as is, subject to the warranty and liability provisions in LICENSE to the extent permitted by law.
+
+For copyright concerns, open an issue identifying the repository file and the affected work. Omit credentials, private documents and personal information.
