@@ -8,16 +8,16 @@
 
 **网页端 · 找书**　按分类浏览豆瓣热门榜和历史榜，或直接用书名、作者、ISBN 搜索。想找特定版本，可以筛选 EPUB 或 PDF。
 
-![网页端首页，展示搜索框、格式筛选和精选书目排行榜](docs/screenshots/zh-desktop.jpg)
+![网页端首页，展示搜索框、格式筛选和精选书目排行榜](docs/screenshots/zh-classics-desktop.jpg)
 
 **手机端 · 看详情、分享书单**　点开图书查看简介、评分和短评，轻点红心即可收藏。生成书单卡片后，朋友可以在「我的书单」里扫码导入书名和作者。
 
 <p align="center">
-  <img src="docs/screenshots/zh-details.jpg" width="42%" alt="手机端图书详情，展示简介、评分和短评">
-  <img src="docs/screenshots/zh-share.jpg" width="42%" alt="手机端书单分享卡片，包含三本书的二维码">
+  <img src="docs/screenshots/zh-classics-details.jpg" width="42%" alt="手机端图书详情，展示简介、评分和短评">
+  <img src="docs/screenshots/zh-classics-share.jpg" width="42%" alt="手机端书单分享卡片，包含三本书的二维码">
 </p>
 
-*截图中的榜单、评分和短评均为示例数据。*
+*截图中的榜单、评分和短评均为示例数据。封面来自 [Standard Ebooks](https://standardebooks.org/)。*
 
 **传书记录** 仅在当前浏览器、当前站点保存最近 200 次传书，不随配置导出。已提交表示发件服务器已接收邮件，请在 Kindle 上确认是否送达。共用设备上可单独清空记录。
 
